@@ -13,7 +13,7 @@ The files are release assets, one release per group; this tree holds the descrip
 
 | Group | Release | What for | Licences |
 |---|---|---|---|
-| [`genre-mood/`](genre-mood/README.md) | [`genre-mood-1`](https://github.com/niklastshiang/models/releases/tag/genre-mood-1) | Music style (genre) and mood from audio | CC BY-NC-ND 4.0, CC BY-NC-SA 4.0 |
+| [`genre-mood/`](genre-mood/README.md) | [`genre-mood-2`](https://github.com/niklastshiang/models/releases/tag/genre-mood-2) (before it: [`genre-mood-1`](https://github.com/niklastshiang/models/releases/tag/genre-mood-1)) | Music style (genre) and mood from audio | CC BY-NC-ND 4.0, CC BY-NC-SA 4.0 |
 | [`lyrics/`](lyrics/README.md) | [`lyrics-1`](https://github.com/niklastshiang/models/releases/tag/lyrics-1) | Aligning lyrics to the singing, separating the vocals | CC BY-NC 4.0; for `htdemucs.onnx` not clear, see its README |
 
 A file is downloaded from
